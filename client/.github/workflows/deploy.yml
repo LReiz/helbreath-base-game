@@ -1,0 +1,132 @@
+name: Deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: 'Deploy channel'
+        required: true
+        default: 'test'
+        type: choice
+        options:
+          - stable
+          - test
+      game_version:
+        description: 'Game version'
+        required: true
+        default: '0.1.0'
+        type: string
+
+env:
+  DEPLOY_HOST: helbreath@s1.xandium.io
+  DEPLOY_ROOT: /home/helbreath/patch.helbreath.dev
+
+jobs:
+  deploy-linux:
+    runs-on: [self-hosted, Linux]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build (Release)
+        run: |
+          cmake -B build \
+            -DCMAKE_TOOLCHAIN_FILE=$VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake \
+            -DCMAKE_BUILD_TYPE=Release
+          cmake --build build -j$(nproc)
+
+      - name: Clean previous output
+        run: rm -rf patch-output/ deploy/
+
+      - name: Stage shared assets
+        run: |
+          mkdir -p deploy/shared/assets
+          cp -r /data/hbx/assets/* deploy/shared/assets/
+
+      - name: Stage linux binaries
+        run: |
+          mkdir -p deploy/linux
+          cp bin/helbreath_client deploy/linux/
+          cp bin/helbreath deploy/linux/
+          chmod 755 deploy/linux/helbreath_client deploy/linux/helbreath
+
+      - name: Build shared manifest
+        run: |
+          ./bin/hb-patch build \
+            --source ./deploy/shared/ \
+            --output ./patch-output/ \
+            --channel ${{ inputs.channel }} \
+            --game-version ${{ inputs.game_version }} \
+            --key ~/keys/helbreath-client-assets.priv
+
+      - name: Build linux manifest
+        run: |
+          ./bin/hb-patch build \
+            --source ./deploy/linux/ \
+            --platform linux \
+            --output ./patch-output/ \
+            --channel ${{ inputs.channel }} \
+            --game-version ${{ inputs.game_version }} \
+            --key ~/keys/helbreath-client-assets.priv
+
+      # Push shared and linux separately so --delete only affects each scope
+      - name: Push shared files
+        run: |
+          rsync -avz --delete \
+            -e 'ssh -i ~/keys/do-default' \
+            ./patch-output/${{ inputs.channel }}/manifest.json \
+            ./patch-output/${{ inputs.channel }}/files \
+            ${{ env.DEPLOY_HOST }}:${{ env.DEPLOY_ROOT }}/${{ inputs.channel }}/
+
+      - name: Push linux files
+        run: |
+          rsync -avz --delete \
+            -e 'ssh -i ~/keys/do-default' \
+            ./patch-output/${{ inputs.channel }}/linux/ \
+            ${{ env.DEPLOY_HOST }}:${{ env.DEPLOY_ROOT }}/${{ inputs.channel }}/linux/
+
+  deploy-windows:
+    runs-on: [self-hosted, Windows]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build (Release)
+        shell: cmd
+        run: >
+          cmake -B build
+          -DCMAKE_TOOLCHAIN_FILE=%VCPKG_ROOT%/scripts/buildsystems/vcpkg.cmake
+          -DCMAKE_BUILD_TYPE=Release
+          && cmake --build build --config Release
+
+      - name: Clean previous output
+        shell: cmd
+        run: if exist patch-output rmdir /s /q patch-output
+
+      - name: Stage windows binaries
+        shell: cmd
+        run: |
+          if exist deploy\windows rmdir /s /q deploy\windows
+          xcopy bin\launcher deploy\windows\ /E /I /Y
+          copy bin\helbreath_client.exe deploy\windows\
+
+      - name: Build windows manifest
+        shell: cmd
+        run: >
+          bin\hb-patch.exe build
+          --source deploy\windows\
+          --platform windows
+          --output patch-output\
+          --channel ${{ inputs.channel }}
+          --game-version ${{ inputs.game_version }}
+          --key C:\keys\helbreath-client-assets.priv
+
+      - name: Push windows files
+        shell: cmd
+        run: >
+          bin\hb-patch.exe push
+          --source patch-output\%CHANNEL%\windows\
+          --target %DEPLOY_HOST%:%DEPLOY_ROOT%/%CHANNEL%/windows/
+          --ssh-key C:\keys\do-default
+        env:
+          CHANNEL: ${{ inputs.channel }}
