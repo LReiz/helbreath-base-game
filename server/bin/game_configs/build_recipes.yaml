@@ -1,0 +1,1948 @@
+build_recipes:
+  - result: SuperCoal
+    skill_limit: 20
+    average_value: 6
+    max_skill: 30
+    attribute: 0
+    ingredients:
+      - item_id: 355
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: UltraCoal
+    skill_limit: 80
+    average_value: 6
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+  - result: IronIngot
+    skill_limit: 20
+    average_value: 6
+    max_skill: 30
+    attribute: 0
+    ingredients:
+      - item_id: 357
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: MithralIngot
+    skill_limit: 85
+    average_value: 6
+    max_skill: 95
+    attribute: 0
+    ingredients:
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: GoldIngot
+    skill_limit: 70
+    average_value: 6
+    max_skill: 95
+    attribute: 0
+    ingredients:
+      - item_id: 354
+        count: 1
+        value: 0
+      - item_id: 354
+        count: 1
+        value: 0
+      - item_id: 354
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: SilverIngot
+    skill_limit: 40
+    average_value: 6
+    max_skill: 95
+    attribute: 0
+    ingredients:
+      - item_id: 356
+        count: 1
+        value: 0
+      - item_id: 356
+        count: 1
+        value: 0
+      - item_id: 356
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: BlondeIngot
+    skill_limit: 40
+    average_value: 6
+    max_skill: 95
+    attribute: 0
+    ingredients:
+      - item_id: 507
+        count: 1
+        value: 0
+      - item_id: 507
+        count: 1
+        value: 0
+      - item_id: 507
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: Dagger
+    skill_limit: 30
+    average_value: 1
+    max_skill: 40
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: ShortSword
+    skill_limit: 40
+    average_value: 1
+    max_skill: 50
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: MainGauche
+    skill_limit: 50
+    average_value: 1
+    max_skill: 60
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Gradius
+    skill_limit: 60
+    average_value: 1
+    max_skill: 70
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: LongSword
+    skill_limit: 40
+    average_value: 1
+    max_skill: 50
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Sabre
+    skill_limit: 50
+    average_value: 1
+    max_skill: 60
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Scimitar
+    skill_limit: 60
+    average_value: 1
+    max_skill: 70
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Falchion
+    skill_limit: 70
+    average_value: 1
+    max_skill: 80
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Esterk
+    skill_limit: 40
+    average_value: 1
+    max_skill: 50
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+  - result: Rapier
+    skill_limit: 50
+    average_value: 1
+    max_skill: 60
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+  - result: BroadSword
+    skill_limit: 50
+    average_value: 1
+    max_skill: 60
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: BastadSword
+    skill_limit: 60
+    average_value: 1
+    max_skill: 70
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+  - result: Claymore
+    skill_limit: 70
+    average_value: 1
+    max_skill: 80
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: GreatSword
+    skill_limit: 80
+    average_value: 1
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: Flameberge
+    skill_limit: 90
+    average_value: 1
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: GiantSword
+    skill_limit: 95
+    average_value: 1
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: LightAxe
+    skill_limit: 30
+    average_value: 15
+    max_skill: 40
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Tomahoc
+    skill_limit: 40
+    average_value: 15
+    max_skill: 50
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: SexonAxe
+    skill_limit: 50
+    average_value: 15
+    max_skill: 60
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: DoubleAxe
+    skill_limit: 60
+    average_value: 15
+    max_skill: 70
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: WarAxe
+    skill_limit: 70
+    average_value: 15
+    max_skill: 80
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: BattleAxe
+    skill_limit: 90
+    average_value: 15
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: Hauberk(M)
+    skill_limit: 40
+    average_value: 7
+    max_skill: 50
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 207
+        count: 1
+        value: 0
+  - result: ChainHose(M)
+    skill_limit: 50
+    average_value: 8
+    max_skill: 60
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 207
+        count: 1
+        value: 0
+  - result: ScaleMail(M)
+    skill_limit: 60
+    average_value: 9
+    max_skill: 70
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 207
+        count: 1
+        value: 0
+  - result: ChainMail(M)
+    skill_limit: 70
+    average_value: 9
+    max_skill: 80
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 207
+        count: 1
+        value: 0
+  - result: PlateLeggings(M)
+    skill_limit: 80
+    average_value: 8
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 198
+        count: 1
+        value: 0
+  - result: PlateMail(M)
+    skill_limit: 90
+    average_value: 9
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 198
+        count: 1
+        value: 0
+  - result: WizardHauberk(M)
+    skill_limit: 95
+    average_value: 7
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 553
+        count: 1
+        value: 0
+  - result: KnightHauberk(M)
+    skill_limit: 95
+    average_value: 7
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 553
+        count: 1
+        value: 0
+  - result: KnightPlateLeg(M)
+    skill_limit: 95
+    average_value: 8
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 553
+        count: 1
+        value: 0
+  - result: KnightPlateMail(M)
+    skill_limit: 99
+    average_value: 8
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 553
+        count: 1
+        value: 0
+  - result: Helm(M)
+    skill_limit: 75
+    average_value: 21
+    max_skill: 85
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 200
+        count: 1
+        value: 0
+  - result: FullHelm(M)
+    skill_limit: 80
+    average_value: 21
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 200
+        count: 1
+        value: 0
+  - result: KnightFullHelm(M)
+    skill_limit: 95
+    average_value: 21
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 553
+        count: 1
+        value: 0
+  - result: Wings-Helm(M)
+    skill_limit: 95
+    average_value: 21
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 200
+        count: 1
+        value: 0
+  - result: Horned-Helm(M)
+    skill_limit: 99
+    average_value: 21
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 200
+        count: 1
+        value: 0
+  - result: Hauberk(W)
+    skill_limit: 40
+    average_value: 0
+    max_skill: 11
+    attribute: 50
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 207
+        count: 1
+        value: 0
+  - result: ChainHose(W)
+    skill_limit: 50
+    average_value: 12
+    max_skill: 60
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 207
+        count: 1
+        value: 0
+  - result: ScaleMail(W)
+    skill_limit: 60
+    average_value: 13
+    max_skill: 70
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 207
+        count: 1
+        value: 0
+  - result: ChainMail(W)
+    skill_limit: 70
+    average_value: 13
+    max_skill: 80
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 207
+        count: 1
+        value: 0
+  - result: PlateLeggings(W)
+    skill_limit: 80
+    average_value: 12
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 198
+        count: 1
+        value: 0
+  - result: PlateMail(W)
+    skill_limit: 90
+    average_value: 13
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 198
+        count: 1
+        value: 0
+  - result: KnightHauberk(W)
+    skill_limit: 95
+    average_value: 11
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 553
+        count: 1
+        value: 0
+  - result: KnightPlateLeg(W)
+    skill_limit: 95
+    average_value: 12
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 553
+        count: 1
+        value: 0
+  - result: KnightPlateMail(W)
+    skill_limit: 99
+    average_value: 9
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 553
+        count: 0
+        value: 1
+  - result: Helm(W)
+    skill_limit: 75
+    average_value: 21
+    max_skill: 85
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 200
+        count: 1
+        value: 0
+  - result: FullHelm(W)
+    skill_limit: 80
+    average_value: 21
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 200
+        count: 0
+        value: 1
+  - result: KnightFullHelm(W)
+    skill_limit: 95
+    average_value: 21
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 553
+        count: 1
+        value: 0
+  - result: Wings-Helm(W)
+    skill_limit: 95
+    average_value: 21
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 200
+        count: 0
+        value: 1
+  - result: Horned-Helm(W)
+    skill_limit: 99
+    average_value: 21
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 504
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 200
+        count: 0
+        value: 1
+  - result: LongSword+1
+    skill_limit: 45
+    average_value: 1
+    max_skill: 80
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Sabre+1
+    skill_limit: 55
+    average_value: 1
+    max_skill: 85
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Scimitar+1
+    skill_limit: 65
+    average_value: 1
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Falchion+1
+    skill_limit: 75
+    average_value: 1
+    max_skill: 95
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Esterk+1
+    skill_limit: 45
+    average_value: 1
+    max_skill: 65
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Rapier+1
+    skill_limit: 55
+    average_value: 1
+    max_skill: 75
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: BroadSword+1
+    skill_limit: 55
+    average_value: 1
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: BastadSword+1
+    skill_limit: 65
+    average_value: 1
+    max_skill: 95
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 357
+        count: 1
+        value: 0
+  - result: Claymore+1
+    skill_limit: 75
+    average_value: 1
+    max_skill: 96
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: GreatSword+1
+    skill_limit: 84
+    average_value: 1
+    max_skill: 97
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+  - result: Flameberge+1
+    skill_limit: 93
+    average_value: 1
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+  - result: LightAxe+1
+    skill_limit: 40
+    average_value: 15
+    max_skill: 60
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: Tomahoc+1
+    skill_limit: 45
+    average_value: 15
+    max_skill: 70
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: SexonAxe+1
+    skill_limit: 55
+    average_value: 15
+    max_skill: 80
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 355
+        count: 1
+        value: 0
+  - result: DoubleAxe+1
+    skill_limit: 65
+    average_value: 15
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: WarAxe+1
+    skill_limit: 80
+    average_value: 15
+    max_skill: 94
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 1
+        value: 0
+  - result: BattleAxe+1
+    skill_limit: 95
+    average_value: 15
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 505
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+  - result: LongSword+2
+    skill_limit: 55
+    average_value: 1
+    max_skill: 80
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: Sabre+2
+    skill_limit: 65
+    average_value: 1
+    max_skill: 85
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 0
+        value: 1
+  - result: Scimitar+2
+    skill_limit: 75
+    average_value: 1
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 0
+        value: 1
+  - result: Falchion+2
+    skill_limit: 85
+    average_value: 1
+    max_skill: 95
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 0
+        value: 1
+  - result: Esterk+2
+    skill_limit: 55
+    average_value: 1
+    max_skill: 65
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 0
+        value: 1
+  - result: Rapier+2
+    skill_limit: 65
+    average_value: 1
+    max_skill: 75
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+      - item_id: 501
+        count: 0
+        value: 1
+  - result: BroadSword+2
+    skill_limit: 65
+    average_value: 1
+    max_skill: 80
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: BastadSword+2
+    skill_limit: 75
+    average_value: 1
+    max_skill: 85
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: Claymore+2
+    skill_limit: 85
+    average_value: 1
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: GreatSword+2
+    skill_limit: 94
+    average_value: 1
+    max_skill: 95
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+  - result: Flameberge+2
+    skill_limit: 97
+    average_value: 1
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: LightAxe+2
+    skill_limit: 50
+    average_value: 15
+    max_skill: 75
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 502
+        count: 1
+        value: 0
+  - result: Tomahoc+2
+    skill_limit: 55
+    average_value: 0
+    max_skill: 15
+    attribute: 80
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: SexonAxe+2
+    skill_limit: 65
+    average_value: 0
+    max_skill: 15
+    attribute: 85
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: DoubleAxe+2
+    skill_limit: 75
+    average_value: 15
+    max_skill: 90
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: WarAxe+2
+    skill_limit: 90
+    average_value: 15
+    max_skill: 95
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0
+  - result: BattleAxe+2
+    skill_limit: 99
+    average_value: 15
+    max_skill: 100
+    attribute: 0
+    ingredients:
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 506
+        count: 1
+        value: 0
+      - item_id: 503
+        count: 1
+        value: 0
+      - item_id: 508
+        count: 1
+        value: 0
+      - item_id: 195
+        count: 1
+        value: 0
+      - item_id: 500
+        count: 1
+        value: 0

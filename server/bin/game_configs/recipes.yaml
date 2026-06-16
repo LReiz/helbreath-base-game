@@ -1,0 +1,189 @@
+alchemy_recipes:
+  - id: 1
+    result: HealthPotion
+    skill_limit: 20
+    difficulty: 10
+    ingredients:
+      - item_id: 220
+        count: 1
+      - item_id: 192
+        count: 1
+      - item_id: 191
+        count: 1
+  - id: 2
+    result: ManaPotion
+    skill_limit: 20
+    difficulty: 10
+    ingredients:
+      - item_id: 220
+        count: 1
+      - item_id: 193
+        count: 1
+      - item_id: 189
+        count: 1
+  - id: 3
+    result: RevitalizingPotion
+    skill_limit: 20
+    difficulty: 10
+    ingredients:
+      - item_id: 220
+        count: 1
+      - item_id: 215
+        count: 1
+      - item_id: 188
+        count: 1
+  - id: 4
+    result: DilutionPotion
+    skill_limit: 30
+    difficulty: 20
+    ingredients:
+      - item_id: 220
+        count: 1
+      - item_id: 217
+        count: 1
+      - item_id: 208
+        count: 1
+      - item_id: 190
+        count: 2
+  - id: 5
+    result: BigHealthPotion
+    skill_limit: 40
+    difficulty: 20
+    ingredients:
+      - item_id: 223
+        count: 1
+      - item_id: 220
+        count: 3
+      - item_id: 192
+        count: 1
+      - item_id: 191
+        count: 1
+  - id: 6
+    result: BigManaPotion
+    skill_limit: 40
+    difficulty: 20
+    ingredients:
+      - item_id: 220
+        count: 3
+      - item_id: 197
+        count: 1
+      - item_id: 193
+        count: 1
+      - item_id: 189
+        count: 1
+  - id: 7
+    result: BigRevPotion
+    skill_limit: 40
+    difficulty: 20
+    ingredients:
+      - item_id: 220
+        count: 2
+      - item_id: 215
+        count: 1
+      - item_id: 189
+        count: 1
+      - item_id: 188
+        count: 1
+      - item_id: 188
+        count: 1
+  - id: 8
+    result: InvisibilityPotion
+    skill_limit: 50
+    difficulty: 30
+    ingredients:
+      - item_id: 220
+        count: 1
+      - item_id: 219
+        count: 1
+      - item_id: 208
+        count: 1
+      - item_id: 206
+        count: 1
+  - id: 9
+    result: HairColorPotion
+    skill_limit: 60
+    difficulty: 40
+    ingredients:
+      - item_id: 220
+        count: 1
+      - item_id: 216
+        count: 1
+      - item_id: 205
+        count: 1
+      - item_id: 188
+        count: 1
+  - id: 10
+    result: HairStylePotion
+    skill_limit: 70
+    difficulty: 40
+    ingredients:
+      - item_id: 221
+        count: 1
+      - item_id: 220
+        count: 1
+      - item_id: 204
+        count: 1
+      - item_id: 188
+        count: 1
+  - id: 11
+    result: SkinColorPotion
+    skill_limit: 90
+    difficulty: 60
+    ingredients:
+      - item_id: 220
+        count: 1
+      - item_id: 205
+        count: 1
+      - item_id: 201
+        count: 1
+      - item_id: 190
+        count: 1
+  - id: 12
+    result: SexChangePotion
+    skill_limit: 95
+    difficulty: 70
+    ingredients:
+      - item_id: 225
+        count: 1
+      - item_id: 220
+        count: 1
+      - item_id: 219
+        count: 1
+      - item_id: 210
+        count: 1
+      - item_id: 205
+        count: 1
+      - item_id: 194
+        count: 1
+  - id: 13
+    result: OgrePotion
+    skill_limit: 100
+    difficulty: 80
+    ingredients:
+      - item_id: 222
+        count: 1
+      - item_id: 214
+        count: 1
+      - item_id: 212
+        count: 1
+      - item_id: 211
+        count: 1
+      - item_id: 210
+        count: 1
+      - item_id: 209
+        count: 1
+  - id: 14
+    result: PowerGreenPotion
+    skill_limit: 95
+    difficulty: 80
+    ingredients:
+      - item_id: 554
+        count: 1
+      - item_id: 222
+        count: 1
+      - item_id: 220
+        count: 1
+      - item_id: 199
+        count: 1
+      - item_id: 196
+        count: 1
