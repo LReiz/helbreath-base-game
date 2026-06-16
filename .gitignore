@@ -1,0 +1,57 @@
+# ---- Dependencies & caches ----
+/vcpkg/
+/.vcpkg-cache/
+**/vcpkg_installed/
+node_modules/
+
+# ---- Build output ----
+build/
+dist/
+/server/bin/logs/
+/server/bin/saves/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.lo
+*.slo
+*.la
+*.lai
+
+# ---- Compiled game binaries (no extension on macOS) ----
+/server/bin/hgserver
+/client/bin/helbreath_client
+/client/bin/effect_test_tool
+/client/bin/hb-patch
+
+# ---- Local database (account data / password hashes — never publish) ----
+/pgdata/
+
+# ---- Local dev secrets / runtime config (use the *.example templates) ----
+/server/bin/server.yaml
+
+# ---- Logs ----
+*.log
+*.log.prev
+
+# ---- Proprietary game assets (sprites/sounds/maps) distributed separately ----
+/client/bin/assets/
+*.amd
+*.AMD
+*.pak
+*.lpk
+*.wav
+*.mp3
+*.ogg
+
+# ---- OS / editor cruft ----
+.DS_Store
+*.swp
+.vscode/
+.idea/
