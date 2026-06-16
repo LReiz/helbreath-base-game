@@ -46,7 +46,15 @@ templates and fill them in:
 ## Assets
 
 Game art/audio and binary map tiles (`.amd`/`.pak`/`.wav`) are proprietary and
-excluded (see [`.gitignore`](.gitignore)). The text game data that drives
-gameplay — NPC/item/spell configs (`server/bin/game_configs/`) and per-map
-teleport/spawn YAML (`server/bin/mapdata/*.yaml`) — **is** included so the server
-runs once assets are supplied separately.
+excluded (see [`.gitignore`](.gitignore)). They live in the separate private repo
+**`LReiz/helbreath-assets`** as a release artifact (~440 MB). Install them with:
+
+```bash
+gh release download v1 -R LReiz/helbreath-assets --pattern 'assets.tar.gz' -D /tmp
+tar -xzf /tmp/assets.tar.gz -C client/bin   # creates client/bin/assets/
+```
+
+The text game data that drives gameplay — NPC/item/spell configs
+(`server/bin/game_configs/`) and per-map teleport/spawn YAML
+(`server/bin/mapdata/*.yaml`) — **is** included so the server runs once assets are
+in place.
